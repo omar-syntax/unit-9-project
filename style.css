@@ -1,0 +1,328 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+
+header{
+    height: 100vh;
+    background: linear-gradient(rgba(0, 0, 0, .6), rgba(0, 0, 0, .6)),url(images/headerbg.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+}
+
+nav{
+    width: 100%;
+    background-color: black;
+    
+}
+
+.container{
+    width: 85%;
+    margin: 0px auto;
+    padding: 20px 10px;
+}
+
+.logo h1 a{
+    text-decoration: none;
+    text-transform: uppercase;
+    color: white;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 36px;
+}
+
+
+.logo{
+    float: left;
+    padding-bottom: 13px;
+}
+
+.logo h1 a:hover{
+    color: yellowgreen;
+    transition: all 0.5s;
+}
+
+.main-nav{
+    float: right;
+}
+
+.main-nav ul li{
+    display: inline-block;
+}
+
+.main-nav ul li a{
+    text-decoration: none;
+    text-transform: capitalize;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 26px;
+    color: white;
+    margin: 2px 10px;
+}
+
+
+.main-nav ul li a:hover{
+    color: yellowgreen;
+    transition: all 0.5s;
+}
+
+.main-content{
+    width: 80%;
+    margin: auto;
+}
+
+.main-content h1{
+    text-align: center;
+    width: 80%;
+    color: white;
+    font-size: 60px;
+    font-family: Arial, Helvetica, sans-serif;
+    text-transform: capitalize;
+    margin: auto;
+    margin-top: 100px;
+}
+
+hr{
+    width: 50%;
+    margin: 10px auto;
+    border: 1.5px solid #61c2f7;
+}
+
+.main-content p{
+    width: 50%;
+    text-align: center;
+    color: white;
+    font-size: 20px;
+    margin: 0px auto;
+    margin-top: 5px;
+    margin-bottom: 30px;
+}
+
+.main-content a{
+    text-decoration: none;
+    color: white;
+    border: 1px solid #61c2f7;
+    padding: 10px 20px;
+    margin-left:500px;
+}
+
+.main-content a:hover{
+    background-color: #61c2f7;
+    color: black;
+}
+
+.about{
+    height: 100vh;
+}
+
+section .row{
+    background-color: #eee;
+    height: 50%;
+    padding: 30px;
+    text-align: center;
+}
+
+section h2{
+    font-size: 48px;
+    font-family: Arial, Helvetica, sans-serif;
+    color: black;
+    font-weight: bold;
+    text-transform: capitalize;
+}
+
+.row p {
+    font-size: 26px;
+    color: #828282;
+    padding: 20px;
+    text-align: justify;
+}
+
+.icons{
+    width: 90%;
+    margin: 0 auto;
+    text-align: center;
+    padding: 30px;
+}
+
+.card{
+    padding: 10px;
+    float: left;
+    width: 30%;
+    text-align: center;
+    margin-right: 30px;
+}
+
+.card i {
+    background-color: #61c2f7; 
+    padding: 22px; 
+    color: white; 
+    font-size: 36px; 
+    margin-bottom: 15px; 
+    width: 80px;
+}
+
+.card h3{
+    width: 100%;
+    font-weight: bold;
+    font-family: Arial, Helvetica, sans-serif;
+    text-transform: capitalize;
+}
+
+.card p{
+    color: #828282;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 22px;
+    line-height: 25px;
+}
+
+.card:hover{
+    transform: scale(1.3);
+    transition: all 0.5s;
+    cursor: pointer;
+    font-size: 20px;
+}
+
+.gallery{
+    height: 100vh;
+    text-align: center;
+}
+
+.gallery h2{
+    font-size: 36px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: bold;
+    text-transform: uppercase;
+}
+
+.gallery p{
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 18px;
+    color: #828282;
+    margin-bottom: 25px;
+}
+
+.x-axis{
+    width: 100%;
+}
+
+.x-axis .img{
+    float: left;
+    width: 31%;
+    margin: 1%;
+    position: relative;
+}
+
+.x-axis img{
+    width: 100%;
+}
+
+.overlay{ 
+    position: absolute; 
+    top: 0; right: 0; bottom: 0; left: 0; 
+    background-color: rgba(28, 154, 238, .4); 
+    text-align: center; 
+    display: none;
+} 
+
+.overlay i{ 
+    color: white; 
+    font-size: 50px; 
+    margin-top: 150px; 
+    margin-left: 20px; 
+} 
+
+.overlay i:hover{
+    color: #61c2f7;
+}
+
+
+.img:hover  .overlay{ 
+    display: block; 
+} 
+
+.contact{
+    background: url(images/contactbg.png);
+    background-size: cover;
+    background-position: center;
+    text-align: center;
+    min-height: 100vh; 
+    padding: 50px 0; 
+    margin-top: 150px;
+    position: relative;
+}
+
+.contact-overlay { 
+position: absolute; 
+top: 0; 
+right: 0; 
+left: 0; 
+bottom: 0; 
+background-color: rgba(45, 57, 80,.8); 
+} 
+
+.contact-heading h2{
+    color: white;
+    font-size: 36px;
+    font-family: Arial, Helvetica, sans-serif;
+    text-transform: uppercase;
+}
+
+.contact-heading p{
+    color: #828282;
+    font-family: Arial, Helvetica, sans-serif;
+    text-transform: capitalize;
+}
+
+form{
+    margin-top: 30px;
+}
+
+.form input[type='text'],input[type='email'],textarea{
+    width: 600px;
+    background-color: transparent;
+    padding: 10px;
+    display: block;
+    margin: 10px auto;
+    text-transform: capitalize;
+}
+
+span{
+    color: white;
+}
+
+.form input[type='checkbox']{
+    margin: 15px;
+    background-color: #61c2f7;
+}
+
+input[type='submit']{
+    padding: 10px 30px;
+    background-color: transparent;
+    border: 1px solid #61c2f7;
+    color: white;
+    margin: 15px;
+    margin-left: 220px;
+}
+
+input[type='submit']:hover{
+    background-color: #61c2f7;
+    color: black;
+    transition: all 0.3s;
+}
+
+footer{ 
+    padding: 25px; 
+    background-color: #eee; 
+    text-align: center; 
+} 
+
+footer a{ 
+    text-decoration: none; 
+    font-size: 36px; 
+    margin: 5px; 
+    color: #61c2f7;
+} 
+
+footer a:hover{
+    color: black;
+}
